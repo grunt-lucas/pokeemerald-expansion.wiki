@@ -1,1 +1,1 @@
-Welcome to the pokeemerald-expansion wiki!
+Welcome to the grunt-lucas pokeemerald expansion fork wiki!
